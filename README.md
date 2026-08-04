@@ -15,3 +15,14 @@ Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned
 ```
 ### Usage
 ---
+Instructions to use the script are in the roostermaker.py file. In short: 
+- make sure that the excel file is there, named correctly, and modified to fit the encoding of the shifts as explained in the comment.
+- you can edit the variables listed at the top of the script (i.e. MAX_SHIFTS, MAX_BHV, MIN_DISTANCE, and FILE_NAME) to customize the script to your use.
+Once that is done you only need to run
+```sh
+python roostermaker.py
+```
+and it should create an output for you.
+
+
+If there are any questions or comments feel free to let me know, either in an issue here or through other means.
